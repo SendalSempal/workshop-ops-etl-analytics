@@ -1,0 +1,13 @@
+sku,part_name,category,unit_cost_idr,unit_price_idr,lead_time_days,opening_stock,reorder_point
+OLI-001,Oli Mesin 0.8L MPX,Pelumas,38000,55000,2,60,25
+OLI-002,Oli Mesin 1.0L Synthetic,Pelumas,62000,88000,3,40,18
+BRK-001,Kampas Rem Depan,Pengereman,28000,48000,3,35,15
+BRK-002,Kampas Rem Belakang,Pengereman,24000,42000,3,30,12
+SPK-001,Busi Standar,Pengapian,14000,25000,2,55,20
+FLT-001,Filter Udara,Mesin,32000,52000,4,22,10
+CVT-001,V-Belt Matic,Transmisi,85000,130000,5,16,8
+CVT-002,Roller Set CVT,Transmisi,45000,75000,5,18,8
+TIR-001,Ban Tubeless 90/80-14,Ban,165000,230000,6,14,6
+BAT-001,Aki Kering GTZ5S,Kelistrikan,175000,245000,4,12,5
+LMP-001,Lampu LED Depan,Kelistrikan,40000,70000,4,20,8
+BRG-001,Bearing Roda Depan,Kaki-Kaki,22000,40000,5,25,10

@@ -1,0 +1,620 @@
+order_id,service_date,mechanic,service_type,part_sku,qty,unit_price,labor_fee,payment_method,status,duration_min
+SRV-0375,2026-07-30,Dedi,Servis Ringan,BRK-001,1,48000,0,QRIS,Completed,0
+SRV-0398,2026-11-07,Dedi,Servis Ringan,BRG-001,1,40000,45000,Transfer,Completed,54
+SRV-0022,2026-09-02,Budi,Servis Ringan,SPK-001,1,25000,45000,Transfer,Completed,62
+SRV-0237,2026-07-20,Budi,Pengereman & Kaki-Kaki,OLI-002,1,88000,0,Tunai,Completed,0
+SRV-0428,2026-10-31,Dedi,Servis Ringan,SPK-001,2,25000,45000,Tunai,Completed,59
+SRV-0413,2026-09-21,Dedi,Kelistrikan,OLI-001,1,55000,40000,CASH ,Completed,55
+SRV-0262,2026-10-04,Dedi,Servis Ringan,OLI-001,2,55000,45000,QRIS,Completed,56
+SRV-0044,2026-12-05,Raka,Servis Ringan,SPK-001,1,25000,45000,Tunai,Completed,61
+SRV-0092,2026-09-21,Andi,Kelistrikan,OLI-001,1,55000,40000,QRIS,Completed,32
+SRV-0278,2026-09-13,Raka,Kelistrikan,CVT-002,2,75000,0,Transfer Bank,Completed,0
+SRV-0360,2026-07-28,Dedi,Ganti Oli,BAT-001,1,245000,0,QRIS,Completed,0
+SRV-0135,2026-10-15,Raka,Ganti Oli,BRK-002,1,42000,20000,Transfer,Completed,15
+SRV-0436,2026-08-14,Dedi,Servis Besar,OLI-002,1,88000,95000,QRIS,Cancelled,96
+SRV-0007,2026-08-13,Andi,Ganti Oli,OLI-002,1,88000,20000,Tunai,Cancelled,22
+SRV-0371,2026-09-27,Raka,Ganti Oli,OLI-001,1,55000,20000,QRIS,Completed,22
+SRV-0418,2026-10-08,Budi,Servis Ringan,OLI-001,1,55000.0,45000,QRIS,Completed,55
+SRV-0128,2026-08-06, Dedi ,Ganti Oli,OLI-002,1,88000,20000,QRIS,completed,33
+SRV-0036,2026-08-09,Andi,Pengereman & Kaki-Kaki,CVT-001,2,130000,35000,QRIS,Cancelled,55
+SRV-0174,20/09/2026,Raka,Servis Besar,CVT-001,2,130000,95000,QRIS,Cancelled,102
+SRV-0292,2026-07-07,Raka,Ganti Oli,BAT-001,1,245000,0,QRIS,Completed,0
+SRV-0140,8 Aug 2026,Dedi,Ganti Oli,BRK-001,1,48000,20000,QRIS,Completed,24
+SRV-0301,2026-10-03,Andi,Ganti Oli,OLI-001,1,55000,0,Transfer,Completed,0
+SRV-0132,2026-10-10,Budi,Ganti Oli,,1,88000,20000,Transfer,Completed,19
+SRV-0068,2026-07-03,Andi,Ganti Oli,CVT-001,1,130000,0,Tunai,Completed,0
+SRV-0382,2026-09-26,Andi,Ganti Oli,TIR-001,1,230000,20000,Transfer,Completed,22
+SRV-0115,2026-07-18,Andi,Servis Ringan,LMP-001,2,70000,45000,Transfer,Completed,61
+SRV-0213,2026-11-18,Dedi,Pengereman & Kaki-Kaki,BAT-001,1,245000,0,QRIS,Completed,0
+SRV-0181,2026-07-08,Budi,Ganti Oli,SPK-001,2,25000,20000,QRIS,Completed,30
+SRV-0086,2026-10-14,Budi,Ganti Oli,OLI-001,1,55000,20000,QRIS,Completed,21
+SRV-0358,2026-09-09,Dedi,Kelistrikan,FLT-001,1,"52,000",40000,Tunai,Completed,52
+SRV-0308,2026-09-17,Budi,Ganti Oli,OLI-001,1,55000,20000,Tunai,Pending,17
+SRV-0046,2026-09-11,Raka,Ganti Oli,OLI-001,1,55000,0,QRIS,Completed,0
+SRV-0427,2026-09-19,Andi,Pengereman & Kaki-Kaki,OLI-001,1,55000,35000,QRIS,Completed,52
+SRV-0417,2026-09-03,Budi,Servis Ringan,BRK-002,1,42000,45000,Transfer,Completed,42
+SRV-0213,2026-11-18,Dedi,Pengereman & Kaki-Kaki,CVT-001,1,130000,35000,QRIS,Completed,55
+SRV-0324,2026-07-15,Andi,Servis Ringan,OLI-001,1,55000,45000,Tunai,Cancelled,60
+SRV-0139,2026-10-27,Dedi,Servis Besar,BAT-001,1,245000,95000,QRIS,Completed,113
+SRV-0226,29/11/2026,Andi,Servis Besar,FLT-001,1,52000,95000,QRIS,Completed,98
+SRV-0312,2026-11-27,Budi,Ganti Oli,CVT-002,1,75000,0,Tunai,Completed,0
+SRV-0197,2026-10-29,  budi,Servis Besar,SPK-001,1,25000,95000,Tunai,DONE,101
+SRV-0143,2026-11-06,Andi,Kelistrikan,CVT-001,1,130000,40000,Tunai,Cancelled,39
+SRV-0161,2026-11-07,Budi,Servis Ringan,BRK-001,1,48000,0,Tunai,Completed,0
+SRV-0089,2026-09-13,Raka,Servis Ringan,BRK-001,2,48000,45000,Transfer,Completed,50
+SRV-0202,2026-07-21,Raka,Kelistrikan,SPK-001,1,25000,40000,Tunai,Completed,45
+SRV-0251,27 Jul 2026,Budi,Ganti Oli,BRK-001,1,48000,20000,Tunai,Completed,27
+SRV-0269,2026-09-15,Budi,Servis Besar,FLT-001,1,52000,95000,Tunai,Completed,95
+SRV-0078,2026-09-11,Dedi,Ganti Oli,FLT-001,2,52000,20000,Transfer,Completed,17
+SRV-0027,18/07/2026,Andi,Servis Ringan,SPK-001,1,25000,45000,Transfer,Completed,65
+SRV-0263,2026-08-06,Raka,Servis Ringan,OLI-001,1,55000,45000,QRIS,Completed,49
+SRV-0032,2026-09-26,Andi,Servis Besar,TIR-001,1,230000,95000,Tunai,Completed,112
+SRV-0188,2026-07-03,Budi,Servis Ringan,OLI-001,1,55000,45000,Tunai,Completed,63
+SRV-0156,2026-10-04,Andi,Ganti Oli,LMP-001,1,70000,0,Tunai ,Completed,0
+SRV-0319,2026-08-14,Raka,Ganti Oli,FLT-001,2,52000,0,Tunai,Completed,0
+SRV-0321,2026-11-17,budi,Kelistrikan,BRK-001,1,48000,40000,QRIS,completed,50
+SRV-0088,18/09/2026,Budi,Servis Ringan,LMP-001,1,70000,45000,Tunai,Completed,37
+SRV-0346,2026-11-19,Raka,Pengereman & Kaki-Kaki,SPK-001,1,25000,35000,QRIS,Completed,46
+SRV-0332,2026-08-26,Budi,Kelistrikan,FLT-001,1,Rp 52.000,0,Tunai,Completed,0
+SRV-0326,04/11/2026,Raka,Ganti Oli,SPK-001,2,25000,20000,Tunai,Completed,15
+SRV-0367,2026-09-26,Dedi,Kelistrikan,,1,130000,40000,Transfer,Completed,53
+SRV-0379,2026-11-08,Budi,Servis Besar,BRG-001,1,40000,95000,Transfer,Completed,88
+SRV-0438,2026-10-01,Budi,Servis Besar,BRK-002,1,Rp 42.000,95000,QRIS,Completed,98
+SRV-0328,2026-11-12,Raka,Kelistrikan,BRK-001,1,48000,40000,QRIS,Completed,36
+SRV-0279,15/12/2026,Andi,Servis Besar,CVT-002,1,75000,95000,Tunai,Completed,89
+SRV-0254,2026-07-28,ANDI,Servis Ringan,BAT-001,1,245000,45000,Tunai,DONE,65
+SRV-0264,2026-07-12,Budi,Ganti Oli,OLI-002,1,88000,0,QRIS,Completed,0
+SRV-0288,2026-08-03,Dedi,Ganti Oli,OLI-002,1,88000,0,Tunai,Completed,0
+SRV-0076,2026-12-06,Budi,Servis Ringan,OLI-002,1,88000,45000,Tunai,Completed,58
+SRV-0426,2026-09-20,Dedi,Servis Ringan,CVT-002,1,75000,0,QRIS,Completed,0
+SRV-0339,2026-10-18,  budi,Ganti Oli,FLT-001,1,52000,0,QRIS,completed,0
+SRV-0021,2026-10-12, Raka ,Pengereman & Kaki-Kaki,BRK-002,1,42000,35000,Tunai,completed,33
+SRV-0407,2026-08-19,  raka,Servis Ringan,OLI-001,1,55000,45000,Tunai,PROSES,56
+SRV-0223,2026-11-30,Budi,Servis Ringan,BRK-002,1,42000,45000,QRIS,Completed,56
+SRV-0333,2026-12-19,Raka,Servis Ringan,CVT-001,1,130000,0,Tunai,Completed,0
+SRV-0096,2026-12-20, Dedi ,Kelistrikan,OLI-001,1,55000,40000,QRIS,selesai,45
+SRV-0052,2026-09-24,Raka,Kelistrikan,CVT-001,1,130000,40000,Tunai,Completed,27
+SRV-0195,2026-11-27,Dedi,Ganti Oli,SKU-999,1,230000,20000,QRIS,Completed,30
+SRV-0121,30 Nov 2026,Raka,Servis Ringan,FLT-001,1,52000,45000,Tunai,Completed,54
+SRV-0209,2026-09-25,Raka,Servis Ringan,BRK-002,1,42000,45000,Tunai,Completed,59
+SRV-0416,2026-11-15,Dedi,Servis Besar,OLI-001,1,55000.0,0,Tunai,Completed,0
+SRV-0255,2026-12-14,ANDI,Servis Ringan,BRG-001,1,40000,45000,Transfer,DONE,54
+SRV-0138,2026-09-28,Andi,Ganti Oli,CVT-001,2,130000,20000,Tunai,Completed,15
+SRV-0145,2026-12-13,Raka,Ganti Oli,TIR-001,1,230000,20000,QRIS,Completed,15
+SRV-0167,2026-12-02,Andi,Servis Ringan,BRK-002,1,42000,45000,Tunai ,Completed,45
+SRV-0179,2026-11-10,Raka,Pengereman & Kaki-Kaki,OLI-001,1,55000,0,Tunai,Pending,0
+SRV-0072,2026-08-19,Raka,Ganti Oli,OLI-001,2,55000,20000,Tunai,Completed,15
+SRV-0347,2026-10-16,Budi,Servis Ringan,OLI-001,1,55000,45000,QRIS,Completed,39
+SRV-0344,2026-07-09,Andi,Ganti Oli,OLI-001,1,55000,0,Tunai,Cancelled,0
+SRV-0355,2026-10-30,Raka,Servis Ringan,OLI-002,1,88000,45000,Transfer,Completed,61
+SRV-0010,2026-08-05,Dedi,Ganti Oli,FLT-001,1,52000,20000,Transfer,Completed,15
+SRV-0366,2026-08-19,Budi,Pengereman & Kaki-Kaki,OLI-001,2,55000,35000,QRIS,Completed,42
+SRV-0040,2026-09-05,Andi,Servis Ringan,BRK-002,1,Rp 42.000,0,Tunai,Completed,0
+SRV-0253,2026-09-15,Dedi,Pengereman & Kaki-Kaki,SPK-001,1,25000,35000,Tunai,Completed,41
+SRV-0290,2026-08-08,Dedi,Servis Ringan,CVT-001,1,130000,45000,Transfer,Completed,49
+SRV-0025,2026-11-02,Andi,Ganti Oli,SKU-999,1,130000,20000,Transfer,Completed,16
+SRV-0100,2026-09-04,Budi,Kelistrikan,BRK-001,1,48000,0,Transfer,Completed,0
+SRV-0015,2026-11-02,Budi,Kelistrikan,SPK-001,1,25000,40000,QRIS,Completed,42
+SRV-0100,2026-09-04,Budi,Kelistrikan,BRK-002,1,42000,40000,Transfer,Completed,39
+SRV-0029,2026-07-19,Budi,Servis Ringan,LMP-001,2,Rp 70.000,0,Transfer,Completed,0
+SRV-0443,2026-07-28,Budi,Ganti Oli,SPK-001,1,25000,20000,Transfer,Completed,37
+SRV-0283,2026-09-11,Raka,Servis Ringan,OLI-001,1,55000,0,QRIS,Completed,0
+SRV-0370,2026-10-04,Budi,Kelistrikan,SPK-001,1,25000,40000,QRIS,Completed,49
+SRV-0330,2026-12-05,Raka,Ganti Oli,OLI-002,1,"88,000",20000,QRIS,Completed,28
+SRV-0055,2026-11-17,Andi,Servis Ringan,FLT-001,1,52000,45000,tunai,Completed,43
+SRV-0316,2026-07-04,Budi,Pengereman & Kaki-Kaki,SPK-001,1,25000,0,Tunai,Completed,0
+SRV-0285,2026-08-03,Raka,Ganti Oli,OLI-001,1,55000,20000,Transfer,Completed,39
+SRV-0439,2026-08-11,DEDI,Ganti Oli,BAT-001,1,245000,0,Tunai,selesai,0
+SRV-0137,2026-09-25,Andi,Servis Ringan,OLI-002,1,88000,45000,Tunai,Completed,40
+SRV-0074,17/07/2026,Dedi,Servis Ringan,BRK-001,1,48000,0,QRIS,Completed,0
+SRV-0359,2026-10-10,Budi,Ganti Oli,SPK-001,1,25000,20000,Transfer,Completed,31
+SRV-0009,2026-10-10,Dedi,Ganti Oli,SPK-001,1,25000,20000,Tunai,Completed,15
+SRV-0148,2026-11-12,Budi,Servis Besar,LMP-001,1,70000,95000,QRIS,Completed,98
+SRV-0043,2026-09-15,Raka,Servis Besar,BRK-002,1,42000,95000,Tunai,Completed,95
+SRV-0448,2026-10-05,Andi,Servis Besar,SPK-001,1,25000,95000,Tunai,Completed,95
+SRV-0182,2026-12-12,Raka,Servis Ringan,FLT-001,1,52000,45000,QRIS,Completed,60
+SRV-0257,2026-10-27,ANDI,Servis Ringan,CVT-002,1,75000,45000,QRIS,completed,44
+SRV-0384,2026-11-01,Dedi,Ganti Oli,BAT-001,1,245000,20000,QRIS,Completed,22
+SRV-0082,2026-12-20,Raka,Servis Ringan,LMP-001,1,Rp 70.000,45000,QRIS,Completed,59
+SRV-0104,2026-12-06,Raka,Servis Besar,OLI-001,1,55000,95000,QRIS,Completed,108
+SRV-0004,2026-09-25,Budi,Ganti Oli,BRK-002,2,42000,0,Tunai,Completed,0
+SRV-0224,2026-08-25, Budi ,Ganti Oli,SPK-001,1,25000,20000,Tunai,CANCEL ,19
+SRV-0193,2026-11-08,dedi,Servis Besar,BRK-002,2,42000,0,QRIS,Selesai ,0
+SRV-0400,2026-12-07,Raka,Servis Besar,LMP-001,1,70000,95000,QRIS,Pending,114
+SRV-0344,2026-07-09,Andi,Ganti Oli,OLI-002,1,88000,20000,Tunai,Cancelled,34
+SRV-0084,2026-08-11,Raka,Servis Ringan,SPK-001,1,25000,45000,Tunai,Cancelled,50
+SRV-0230,2026-11-28,  andi,Servis Ringan,OLI-002,1,88000,45000,Transfer,Selesai ,62
+SRV-0348,2026-07-26,Raka,Pengereman & Kaki-Kaki,BRK-002,-1,42000,35000,Tunai,Completed,58
+SRV-0355,2026-10-30,Raka,Servis Ringan,OLI-002,1,88000,45000,Transfer,Completed,61
+SRV-0322,2026-09-21,Dedi,Ganti Oli,CVT-002,1,75000,20000,Tunai,Completed,15
+SRV-0037,2026-09-02,Raka,Ganti Oli,OLI-002,1,88000,20000,Tunai,Completed,32
+SRV-0216,2026-08-03,Dedi,Servis Ringan,,1,55000,45000,QRIS,Completed,36
+SRV-0442,2026-08-16,Raka,Ganti Oli,OLI-002,1,88000,20000,Tunai,Completed,31
+SRV-0026,2026-11-27,Dedi,Servis Ringan,TIR-001,1,230000,45000,QRIS,Completed,62
+SRV-0294,2026-08-14,Dedi,Kelistrikan,OLI-002,2,88000,40000,Tunai,Completed,49
+SRV-0060,2026-07-30,Andi,Servis Ringan,CVT-001,1,130000,45000,QRIS,Completed,43
+SRV-0107,2026-07-30,dedi,Kelistrikan,FLT-001,1,52000,40000,QRIS,completed,29
+SRV-0163,2026-10-31,Andi,Pengereman & Kaki-Kaki,CVT-002,1,75000,0,QRIS,Cancelled,0
+SRV-0034,2026-07-20,Andi,Servis Ringan,OLI-001,1,55000,45000,Tunai,Completed,61
+SRV-0151,2026-10-21,Budi,Servis Ringan,CVT-001,0,130000,45000,QRIS,Pending,56
+SRV-0298,2026-12-18,Andi,Ganti Oli,BRK-001,1,48000,20000,Tunai,Completed,32
+SRV-0307,2026-10-13,Budi,Ganti Oli,SKU-999,1,48000,20000,QRIS,Completed,21
+SRV-0433,2026-11-22,Andi,Servis Besar,OLI-002,1,88000,95000,Transfer,Completed,100
+SRV-0169,2026-10-02,Andi,Kelistrikan,OLI-001,1,55000,40000,QRIS,Completed,29
+SRV-0385,2026-08-03,Dedi,Kelistrikan,FLT-001,2,52000,40000,Transfer,Completed,28
+SRV-0014,2026-11-03, Budi ,Ganti Oli,BAT-001,1,245000,0,Transfer,selesai,0
+SRV-0176,2026-10-01,Raka,Servis Ringan,CVT-001,1,130000,0,Tunai,Cancelled,0
+SRV-0155,2026-08-07,Dedi,Ganti Oli,OLI-001,1,55000,20000,Tunai,Completed,39
+SRV-0116,2026-08-03,Raka,Pengereman & Kaki-Kaki,OLI-002,1,"88,000",0,QRIS,Completed,0
+SRV-0436,2026-08-14,Dedi,Servis Besar,BRG-001,1,40000,0,QRIS,Cancelled,0
+SRV-0159,2026-11-05,Budi,Servis Besar,SPK-001,1,Rp 25.000,95000,Tunai,Completed,103
+SRV-0124,2026-08-03,Budi,Servis Ringan,BAT-001,2,245000,45000,QRIS,Completed,52
+SRV-0398,7 Nov 2026,Dedi,Servis Ringan,BRK-002,1,42000,0,Transfer,Completed,0
+SRV-0336,2026-07-20,Budi,Servis Ringan,FLT-001,1,52000,45000,Transfer,Completed,54
+SRV-0058,2026-10-16,Raka,Pengereman & Kaki-Kaki,BRK-001,1,48000,35000,CASH ,Completed,45
+SRV-0088,2026-09-18,Budi,Servis Ringan,FLT-001,2,"52,000",0,Tunai,Completed,0
+SRV-0073,2026-11-03,Budi,Pengereman & Kaki-Kaki,BRG-001,2,40000,35000,Tunai,Completed,48
+SRV-0193,2026-11-08,Dedi,Servis Besar,OLI-001,1,55000,95000,QRIS,Completed,94
+SRV-0098,2026-08-12,Raka,Kelistrikan,OLI-002,1,88000,0,Tunai,Completed,0
+SRV-0280,2026-11-03,Andi,Servis Ringan,BRK-002,1,42000,0,QRIS,Completed,0
+SRV-0351,2026-07-26,Andi,Ganti Oli,BRK-002,1,42000,20000,Tunai,Completed,33
+SRV-0307,2026-10-13,budi,Ganti Oli,CVT-001,1,130000,0,QRIS,DONE,0
+SRV-0006,2026-08-29,Budi,Servis Ringan,OLI-002,1,88000,45000,QRIS,Completed,49
+SRV-0142,2026-11-07,Dedi,Servis Ringan,SPK-001,1,25000,0,Transfer,Completed,0
+SRV-0171,2026-07-20,ANDI,Servis Ringan,OLI-001,1,55000,45000,Tunai,completed,47
+SRV-0166,2026-08-17,Dedi,Servis Besar,CVT-001,1,130000,95000,Transfer,Completed,96
+SRV-0450,2026-11-01,ANDI,Servis Ringan,CVT-002,1,75000,45000,QRIS,PROSES,52
+SRV-0310,2026-11-07,Andi,Servis Besar,BRG-001,1,40000,95000,Tunai,Completed,97
+SRV-0194,2026-12-09,  budi,Servis Ringan,SPK-001,1,25000,45000,Transfer,Selesai ,43
+SRV-0327,03/08/2026,Raka,Servis Besar,OLI-001,1,55000,95000,QRIS,Completed,114
+SRV-0325,2026-09-20,Raka,Kelistrikan,OLI-001,2,55000,40000,QRIS,Completed,25
+SRV-0030,2026-10-03,Raka,Ganti Oli,CVT-002,1,75000,20000,QRIS,Completed,36
+SRV-0104,2026-12-06,Raka,Servis Besar,SPK-001,1,25000,0,QRIS,Completed,0
+SRV-0150,2026-12-17,Raka,Pengereman & Kaki-Kaki,CVT-002,1,75000,0,Tunai,Completed,0
+SRV-0073,2026-11-03,Budi,Pengereman & Kaki-Kaki,OLI-002,1,Rp 88.000,0,Tunai,Completed,0
+SRV-0254,2026-07-28,Andi,Servis Ringan,BRK-002,1,42000,0,Tunai,Completed,0
+SRV-0387,2026-09-02,Dedi,Servis Ringan,BAT-001,1,245000,45000,QRIS,Completed,56
+SRV-0053,13 Oct 2026,Raka,Servis Ringan,CVT-002,2,75000,45000,Tunai,Completed,48
+SRV-0028,2026-11-27,Raka,Kelistrikan,OLI-001,1,55000,40000,QRIS,Completed,31
+SRV-0364,2026-09-05,Andi,Kelistrikan,BRK-001,1,48000,0,Tunai ,Completed,0
+SRV-0256,2026-11-25,Andi,Servis Ringan,FLT-001,2,52000,0,QRIS,Completed,0
+SRV-0158,2026-11-13,Dedi,Ganti Oli,FLT-001,1,52000,20000,Tunai,Completed,19
+SRV-0165,2026-07-13,Raka,Ganti Oli,BAT-001,1,245000,20000,Tunai,Cancelled,35
+SRV-0204,2026-08-05,Budi,Kelistrikan,BRK-002,1,42000,40000,Tunai ,Completed,54
+SRV-0187,2026-10-09,Dedi,Kelistrikan,SPK-001,1,25000,40000,QRIS,Completed,31
+SRV-0004,2026-09-25,Budi,Ganti Oli,OLI-001,1,55000,20000,Tunai,Completed,15
+SRV-0388,2026-07-03,Andi,Servis Ringan,OLI-002,1,88000,0,Transfer,Completed,0
+SRV-0249,2026-07-22,  raka,Ganti Oli,BRK-001,1,48000,20000,QRIS,Selesai ,32
+SRV-0061,11/08/2026,Raka,Ganti Oli,BRK-001,2,48000,20000,Transfer,Completed,15
+SRV-0131,2026-11-09,Budi,Servis Ringan,FLT-001,1,52000,45000,Tunai,Completed,38
+SRV-0364,2026-09-05,Andi,Kelistrikan,CVT-001,1,130000,40000,Tunai,Completed,53
+SRV-0111,2026-11-04,Budi,Ganti Oli,LMP-001,1,70000,20000,QRIS,Completed,38
+SRV-0270,2026-10-07,Dedi,Ganti Oli,OLI-001,1,55000,20000,QRIS,Cancelled,30
+SRV-0102,2026-11-25,Raka,Kelistrikan,OLI-001,2,55000,40000,Tunai,Completed,34
+SRV-0009,10 Oct 2026,Dedi,Ganti Oli,BAT-001,1,245000,0,Tunai,Completed,0
+SRV-0381,2026-07-25, Budi ,Ganti Oli,SPK-001,1,25000,0,QRIS,DONE,0
+SRV-0183,2026-10-15,Dedi,Servis Ringan,CVT-001,2,Rp 130.000,45000,QRIS,Completed,45
+SRV-0090,08/11/2026,Andi,Pengereman & Kaki-Kaki,OLI-002,1,88000,0,QRIS,Completed,0
+SRV-0164,2026-09-18,Dedi,Kelistrikan,OLI-002,2,88000,40000,QRIS,Completed,42
+SRV-0389,2026-08-27,Dedi,Servis Ringan,OLI-001,1,55000,45000,Tunai,Completed,42
+SRV-0090,2026-11-08,Andi,Pengereman & Kaki-Kaki,CVT-002,1,75000,35000,QRIS,Completed,38
+SRV-0318,2026-07-11,Dedi,Ganti Oli,OLI-001,1,55000,20000,QRIS,Completed,39
+SRV-0028,2026-11-27,Raka,Kelistrikan,FLT-001,2,52000,0,Qris,Completed,0
+SRV-0095,2026-12-15,Andi,Ganti Oli,FLT-001,2,52000,20000,Transfer,Completed,35
+SRV-0218,2026-07-09,Raka,Servis Ringan,BRG-001,1,40000,45000,Tunai,Completed,59
+SRV-0221,2026-09-15,Dedi,Servis Besar,BRK-002,1,42000,95000,Tunai,Completed,102
+SRV-0006,2026-08-29,  budi,Servis Ringan,LMP-001,1,70000,0,QRIS,Selesai ,0
+SRV-0186,2026-11-25,Raka,Ganti Oli,BRK-001,1,48000,20000, QRIS,Completed,15
+SRV-0449,2026-11-15,Dedi,Servis Ringan,BRK-002,1,42000,45000,Tunai,Completed,54
+SRV-0094,2026-11-29,Raka,Pengereman & Kaki-Kaki,OLI-001,1,55000,35000, QRIS,Completed,57
+SRV-0130,2026-12-06,Budi,Servis Besar,BRK-002,1,42000,95000,Tunai,Completed,93
+SRV-0067,22/09/2026,Andi,Servis Ringan,CVT-001,1,130000,45000,QRIS,Completed,46
+SRV-0065,2026-12-14,Raka,Servis Ringan,CVT-001,-1,130000,45000,QRIS,Completed,64
+SRV-0035,2026-07-11,Raka,Ganti Oli,BAT-001,2,245000,20000,QRIS,Completed,17
+SRV-0396,2026-10-26,Andi,Kelistrikan,TIR-001,1,230000,40000,QRIS,Completed,25
+SRV-0252,2026-11-21,Andi,Servis Ringan,OLI-002,1,88000,45000,qris,Completed,40
+SRV-0376,2026-09-08,Andi,Servis Ringan,OLI-002,1,88000,0,Tunai,Completed,0
+SRV-0205,12/09/2026,Raka,Ganti Oli,SPK-001,1,25000,20000,Transfer,Completed,15
+SRV-0350,2026-08-30,Budi,Pengereman & Kaki-Kaki,BRK-001,2,48000,0,Tunai,Completed,0
+SRV-0289,2026-08-04,Andi,Ganti Oli,CVT-001,1,130000,20000,Tunai,Completed,28
+SRV-0216,2026-08-03,Dedi,Servis Ringan,OLI-002,1,88000.0,0,QRIS,Completed,0
+SRV-0351,2026-07-26,Andi,Ganti Oli,FLT-001,1,52000,0,Tunai,Completed,0
+SRV-0256,2026-11-25,Andi,Servis Ringan,SPK-001,1,25000,45000,QRIS,Completed,43
+SRV-0133,2026-11-05,Dedi,Ganti Oli,FLT-001,1,52000,20000,QRIS,Completed,22
+SRV-0208,2026-08-04,Dedi,Ganti Oli,OLI-002,1,88000,20000,Tunai,Completed,35
+SRV-0363,2026-12-19,Raka,Servis Ringan,OLI-002,1,88000,45000,Tunai,Completed,62
+SRV-0286,2026-12-08,Raka,Servis Besar,OLI-001,-2,55000,95000,Tunai,Completed,109
+SRV-0229,2026-07-21, Dedi ,Pengereman & Kaki-Kaki,SPK-001,1,25000,0,QRIS,Selesai ,0
+SRV-0212,2026-09-18,Budi,Servis Besar,CVT-001,1,130000,0,Tunai,Completed,0
+SRV-0264,2026-07-12,Budi,Ganti Oli,BRG-001,1,40000.0,20000,QRIS,Completed,20
+SRV-0354,2026-08-20,Raka,Servis Ringan,OLI-001,1,55000,45000,QRIS,Completed,49
+SRV-0059,2026-12-14,Budi,Pengereman & Kaki-Kaki,OLI-002,1,88000,35000,Tunai ,Completed,60
+SRV-0011,2026-10-28,Raka,Kelistrikan,BAT-001,1,"245,000",40000,Transfer,Completed,52
+SRV-0335,27 Aug 2026,Andi,Servis Ringan,OLI-001,1,55000,0,QRIS,Completed,0
+SRV-0047,2026-07-19,Dedi,Servis Ringan,BRK-001,1,48000,45000,QRIS,Completed,55
+SRV-0317,2026-07-06,Budi,Ganti Oli,TIR-001,1,230000,20000,Tunai,Completed,30
+SRV-0134,2026-10-10,Budi,Servis Ringan,SPK-001,1,25000,45000,Transfer,Completed,49
+SRV-0036,2026-08-09,Andi,Pengereman & Kaki-Kaki,BRK-001,1,48000,0,QRIS,Cancelled,0
+SRV-0179,10/11/2026,Raka,Pengereman & Kaki-Kaki,SPK-001,1,25000,35000,Tunai,Pending,38
+SRV-0260,2026-09-02,Raka,Ganti Oli,BRK-001,1,48000,20000,Tunai,Pending,29
+SRV-0039,2026-07-18,Raka,Servis Ringan,LMP-001,1,70000,45000,Tunai,Pending,51
+SRV-0123,2026-12-18,Raka,Servis Ringan,BRK-002,1,42000,0,QRIS,Completed,0
+SRV-0155,2026-08-07,Dedi,Ganti Oli,SPK-001,2,25000,0,Tunai,Completed,0
+SRV-0110,2026-09-22,Andi,Servis Besar,OLI-001,1,55000,0,QRIS,Cancelled,0
+SRV-0431,8 Aug 2026,Raka,Servis Ringan,BRK-002,1,42000,45000,QRIS,Completed,63
+SRV-0323,2026-10-29,RAKA,Pengereman & Kaki-Kaki,OLI-002,1,88000,35000,Transfer,completed,37
+SRV-0008,2026-07-15,Andi,Pengereman & Kaki-Kaki,LMP-001,1,70000,35000,Tunai,Completed,55
+SRV-0080,2026-09-12,Dedi,Ganti Oli,SPK-001,1,25000,20000,Tunai,Completed,32
+SRV-0265,2026-11-21,Dedi,Kelistrikan,FLT-001,1,52000,40000,QRIS,Completed,32
+SRV-0291,2026-09-19,Andi,Ganti Oli,SPK-001,1,25000,20000,Tunai,Completed,30
+SRV-0154,2026-10-04,Budi,Servis Besar,OLI-002,2,88000,95000,Transfer,Completed,101
+SRV-0038,2026-10-26,Raka,Servis Ringan,BRK-001,1,48000,45000,Transfer,Completed,60
+SRV-0162,2026-12-16,Budi,Pengereman & Kaki-Kaki,FLT-001,1,52000,0,QRIS,Completed,0
+SRV-0228,2026-10-27,Budi,Servis Ringan,OLI-002,1,88000,45000,Tunai,Completed,65
+SRV-0410,20 Sep 2026,Andi,Kelistrikan,SPK-001,1,25000,40000,Tunai,Completed,41
+SRV-0327,2026-08-03,Raka,Servis Besar,CVT-001,1,130000,0,QRIS,Completed,0
+SRV-0367,2026-09-26,Dedi,Kelistrikan,CVT-002,1,75000,0,Transfer,Completed,0
+SRV-0178,2026-11-19,Andi,Pengereman & Kaki-Kaki,BRK-001,1,48000,0,Tunai,Cancelled,0
+SRV-0303,2026-12-15,Dedi,Ganti Oli,BRK-001,2,48000,0,Tunai,Completed,0
+SRV-0445,2026-07-01,Dedi,Servis Ringan,LMP-001,1,Rp 70.000,45000,Transfer,Completed,46
+SRV-0001,2026-12-11,Budi,Ganti Oli,CVT-001,1,130000,20000,Tunai,Completed,18
+SRV-0075,2026-10-15,Andi,Pengereman & Kaki-Kaki,BRG-001,1,40000,35000,QRIS,Completed,42
+SRV-0420,2026-12-17,Budi,Servis Ringan,TIR-001,1,230000,45000,Tunai,Completed,52
+SRV-0091,2026-11-28,Dedi,Pengereman & Kaki-Kaki,SPK-001,1,25000,35000,QRIS,Completed,44
+SRV-0309,2026-07-12,  andi,Kelistrikan,CVT-001,1,130000,40000,Tunai,batal,41
+SRV-0258,2026-08-05,Raka,Ganti Oli,SPK-001,1,25000,0,Tunai,Completed,0
+SRV-0337,2026-10-20,Andi,Ganti Oli,CVT-001,1,130000,20000,Tunai,Completed,20
+SRV-0262,2026-10-04,Dedi,Servis Ringan,BRK-002,1,42000,0,QRIS,Completed,0
+SRV-0048,2026-07-02,Budi,Pengereman & Kaki-Kaki,OLI-001,1,55000,35000,Tunai ,Pending,37
+SRV-0138,2026-09-28,Andi,Ganti Oli,OLI-001,1,55000,0,Tunai,Completed,0
+SRV-0101,2026-10-17,Raka,Servis Ringan,OLI-002,1,88000,45000,Tunai,Completed,44
+SRV-0123,2026-12-18,Raka,Servis Ringan,OLI-001,1,55000,45000,QRIS,Completed,39
+SRV-0217,2026-07-19,Budi,Servis Ringan,OLI-001,2,55000,45000,Tunai,Pending,57
+SRV-0269,2026-09-15,Budi,Servis Besar,SPK-001,1,25000,0,Tunai,Completed,0
+SRV-0185,2026-07-25,Budi,Ganti Oli,LMP-001,1,70000.0,20000,Transfer,Completed,22
+SRV-0403,2026-08-11,Raka,Servis Besar,CVT-001,1,130000,95000,QRIS,Completed,89
+SRV-0203,05/12/2026,Andi,Ganti Oli,BRK-001,1,48000,0,Transfer,Completed,0
+SRV-0284,2026-10-26,Budi,Ganti Oli,BRK-002,2,"42,000",20000,Tunai,Completed,37
+SRV-0019,2026-11-16,Andi,Servis Besar,OIL-XYZ,1,75000,95000,QRIS,Completed,113
+SRV-0261,2026-10-19,Budi,Ganti Oli,FLT-001,1,52000,20000,Tunai,Completed,18
+SRV-0081,2026-09-21,Raka,Ganti Oli,LMP-001,2,70000,20000,Transfer,Completed,17
+SRV-0288,2026-08-03,Dedi,Ganti Oli,BRK-001,1,48000,20000,Tunai,Completed,22
+SRV-0306,2026-10-03,Dedi,Kelistrikan,OLI-002,1,88000,40000,Tunai,Cancelled,49
+SRV-0203,2026-12-05,Andi,Ganti Oli,OLI-001,1,55000,20000,Transfer,Completed,31
+SRV-0127,2026-12-20,BUDI,Servis Ringan,CVT-001,1,130000,45000,QRIS,completed,56
+SRV-0383,2026-12-14,Andi,Ganti Oli,OLI-001,2,55000,20000,QRIS,Pending,32
+SRV-0045,2026-10-28,Dedi,Servis Ringan,CVT-001,1,130000,45000,QRIS,Completed,41
+SRV-0050,2026-12-04,Dedi,Pengereman & Kaki-Kaki,BRK-002,1,42000,35000,Tunai,Completed,47
+SRV-0441,2026-08-25,Dedi,Servis Ringan,SPK-001,1,25000,45000,Transfer,Completed,50
+SRV-0423,2026-09-27,Andi,Servis Ringan,OLI-002,1,88000,0,tf,Completed,0
+SRV-0369,2026-07-23,Andi,Servis Ringan,OLI-001,1,55000,45000,Tunai,Completed,55
+SRV-0293,2026-07-29,Andi,Servis Ringan,TIR-001,1,230000,0,Tunai ,Cancelled,0
+SRV-0360,2026-07-28,Dedi,Ganti Oli,CVT-001,1,130000,20000,QRIS,Completed,18
+SRV-0024,2026-10-08,Raka,Kelistrikan,BRG-001,1,40000,40000,QRIS,Completed,50
+SRV-0281,2026-10-03,Dedi,Kelistrikan,OLI-001,2,55000,40000,QRIS,Completed,35
+SRV-0031,18 Dec 2026,Raka,Kelistrikan,SPK-001,1,25000,0,Transfer,Completed,0
+SRV-0311,2026-09-05,Raka,Kelistrikan,OLI-002,1,88000,40000,QRIS,Completed,37
+SRV-0116,2026-08-03,Raka,Pengereman & Kaki-Kaki,CVT-002,1,75000,35000,QRIS,Completed,33
+SRV-0033,2026-10-17,Raka,Ganti Oli,SPK-001,1,25000,0,QRIS,Completed,0
+SRV-0014,2026-11-03, Budi ,Ganti Oli,BAT-001,1,245000,0,Transfer,selesai,0
+SRV-0141,2026-10-27,Dedi,Ganti Oli,TIR-001,1,230000,20000,QRIS,Completed,21
+SRV-0222,2026-07-29,Budi,Pengereman & Kaki-Kaki,OLI-002,1,88000,35000,QRIS,Cancelled,43
+SRV-0341,2026-10-23,budi,Ganti Oli,OLI-001,1,55000,20000,Tunai,DONE,24
+SRV-0377,2026-11-11,Andi,Servis Ringan,OLI-002,2,88000,45000,Tunai,Completed,48
+SRV-0215,2026-09-22,Dedi,Ganti Oli,BRK-002,1,42000,20000,QRIS,Completed,16
+SRV-0220,2026-09-28,Budi,Ganti Oli,TIR-001,1,230000,20000,Tunai,Completed,27
+SRV-0111,2026-11-04,Budi,Ganti Oli,FLT-001,1,52000,0,QRIS,Completed,0
+SRV-0063,2026-07-31,Budi,Servis Ringan,OLI-001,1,55000,45000,QRIS,Completed,48
+SRV-0274,2026-09-07,Raka,Servis Ringan,BRG-001,1,40000,45000,Tunai,Completed,59
+SRV-0160,2026-10-15,Andi,Servis Besar,PART-OLD,1,25000,95000,QRIS,Completed,87
+SRV-0343,2026-11-11,Dedi,Kelistrikan,BRK-002,1,42000,40000,Transfer,Completed,46
+SRV-0362,2026-10-12,DEDI,Servis Besar,CVT-001,1,130000,95000,QRIS,DONE,103
+SRV-0031,18 Dec 2026,Raka,Kelistrikan,SPK-001,1,25000,0,Transfer,Completed,0
+SRV-0127,2026-12-20,Budi,Servis Ringan,BRK-001,1,48000,0,QRIS,Completed,0
+SRV-0115,2026-07-18,Andi,Servis Ringan,OLI-001,1,55000,0,Transfer,Completed,0
+SRV-0232,2026-10-06, Dedi ,Servis Ringan,BRK-002,1,42000,45000,Tunai,Selesai ,46
+SRV-0221,2026-09-15,Dedi,Servis Besar,OLI-001,2,55000,0,Tunai,Completed,0
+SRV-0010,2026-08-05,Dedi,Ganti Oli,SPK-001,1,25000,0,Transfer,Completed,0
+SRV-0275,2026-12-15,  andi,Ganti Oli,BRK-002,2,42000,20000,Tunai,Selesai ,15
+SRV-0446,2026-10-06,Raka,Servis Ringan,BRK-002,1,42000,45000,Transfer,Completed,58
+SRV-0136,2026-10-01,Budi,Servis Ringan,BRK-001,1,48000,45000,Tunai,Completed,38
+SRV-0018,2026-12-09,Budi,Ganti Oli,OLI-002,1,88000,20000,Tunai,Completed,38
+SRV-0056,02/08/2026,Budi,Kelistrikan,OLI-001,1,55000,40000,QRIS,Completed,43
+SRV-0072,2026-08-19,Raka,Ganti Oli,OLI-002,1,88000,0,Tunai,Completed,0
+SRV-0331,2026-07-01,Dedi,Pengereman & Kaki-Kaki,LMP-001,2,70000,35000,Transfer,Completed,54
+SRV-0080,2026-09-12,Dedi,Ganti Oli,,2,42000,0,Tunai,Completed,0
+SRV-0334,16/10/2026,Andi,Kelistrikan,TIR-001,1,230000,40000,Transfer,Completed,40
+SRV-0243,2026-07-25,Budi,Ganti Oli,OLI-001,1,55000,20000,Transfer,Cancelled,38
+SRV-0239,2026-12-20,Dedi,Pengereman & Kaki-Kaki,OLI-002,1,88000,35000,Tunai,Cancelled,59
+SRV-0110,2026-09-22,Andi,Servis Besar,,2,42000,95000,QRIS,Cancelled,105
+SRV-0402,2026-11-14,Raka,Pengereman & Kaki-Kaki,OLI-001,1,55000,35000,QRIS,Completed,43
+SRV-0402,2026-11-14,Raka,Pengereman & Kaki-Kaki,OIL-XYZ,1,52000,0,QRIS,Completed,0
+SRV-0003,2026-11-28,Raka,Pengereman & Kaki-Kaki,OLI-002,1,88000,35000,QRIS,Completed,30
+SRV-0426,2026-09-20,Dedi,Servis Ringan,SPK-001,2,25000,45000,QRIS,Completed,54
+SRV-0231,2026-07-31,Dedi,Kelistrikan,SPK-001,-2,25000,40000,QRIS,Completed,47
+SRV-0416,2026-11-15,Dedi,Servis Besar,CVT-001,1,130000,95000,Tunai,Completed,115
+SRV-0168,2026-10-23,Budi,Servis Besar,LMP-001,1,70000,0,Tunai,Pending,0
+SRV-0157,2026-10-29,DEDI,Servis Ringan,SPK-001,1,25000,45000,Tunai,DONE,63
+SRV-0300,2026-10-18,Raka,Servis Ringan,BRK-002,0,42000,45000,QRIS,Completed,43
+SRV-0181,2026-07-08,Budi,Ganti Oli,OLI-001,1,55000,0,QRIS,Completed,0
+SRV-0313,2026-07-31,Budi,Ganti Oli,OLI-002,2,88000,20000,Tunai,Completed,31
+SRV-0226,2026-11-29,Andi,Servis Besar,BRK-001,1,48000,0,QRIS,Completed,0
+SRV-0085,2026-09-19,Raka,Servis Ringan,FLT-001,1,52000,45000,Tunai,Completed,59
+SRV-0409,2026-09-21,Budi,Pengereman & Kaki-Kaki,SPK-001,1,25000,35000,QRIS,Completed,50
+SRV-0189,2026-11-21,Andi,Servis Ringan,OLI-002,2,88000,45000,Tunai,Completed,44
+SRV-0357,2026-07-03,Dedi,Kelistrikan,SPK-001,1,25000,40000,Tunai,Completed,45
+SRV-0002,2026-07-24,Andi,Ganti Oli,SPK-001,1,25000,20000,Tunai ,Completed,29
+SRV-0210,2026-09-22,Budi,Servis Ringan,OLI-002,2,88000,45000,Tunai,Completed,38
+SRV-0191,2026-11-06,Budi,Ganti Oli,OLI-001,2,55000,20000,QRIS,Completed,15
+SRV-0190,04/12/2026,Budi,Ganti Oli,CVT-001,1,130000,0,Tunai,Completed,0
+SRV-0375,2026-07-30,Dedi,Servis Ringan,FLT-001,1,52000.0,45000,QRIS,Completed,38
+SRV-0005,2026-07-21,Raka,Pengereman & Kaki-Kaki,OLI-001,1,55000,35000,Transfer,Completed,49
+SRV-0099,16/08/2026,Andi,Ganti Oli,OLI-001,1,55000,0,Transfer,Completed,0
+SRV-0240,2026-09-03,Raka,Ganti Oli,OLI-002,1,88000,20000,CASH ,Pending,22
+SRV-0001,2026-12-11,Budi,Ganti Oli,SPK-001,1,25000,0,CASH ,Completed,0
+SRV-0345,2026-08-21,andi,Pengereman & Kaki-Kaki,OLI-001,1,55000,35000,Tunai,Selesai ,38
+SRV-0049,2026-08-01,Dedi,Ganti Oli,LMP-001,2,70000,20000,QRIS,Pending,24
+SRV-0043,2026-09-15, Raka ,Servis Besar,LMP-001,2,70000,0,Tunai,DONE,0
+SRV-0311,2026-09-05,Raka,Kelistrikan,OLI-001,1,55000,0,QRIS,Completed,0
+SRV-0242,2026-12-11,Budi,Servis Besar,SPK-001,2,25000,95000,QRIS,Completed,87
+SRV-0113,2026-10-22,Dedi,Kelistrikan,LMP-001,1,70000,40000,Tunai,Pending,52
+SRV-0170,2026-12-13,Raka,Servis Ringan,LMP-001,1,70000,45000,QRIS,Completed,65
+SRV-0120,2026-07-21,Raka,Servis Ringan,,1,130000,45000,Tunai,Completed,37
+SRV-0119,2026-07-08,Budi,Kelistrikan,LMP-001,1,70000.0,40000,Tunai,Completed,52
+SRV-0161,2026-11-07,Budi,Servis Ringan,CVT-001,1,130000,45000,Tunai,Completed,50
+SRV-0393,2026-12-16,Andi,Ganti Oli,SPK-001,1,25000,20000,QRIS,Pending,21
+SRV-0295,2026-09-12,Dedi,Servis Ringan,OLI-002,1,88000,45000,Tunai,Completed,47
+SRV-0303,2026-12-15,Dedi,Ganti Oli,OLI-001,1,55000,20000,Tunai,Completed,17
+SRV-0055,2026-11-17,Andi,Servis Ringan,BRK-002,1,42000,0,Tunai,Completed,0
+SRV-0294,2026-08-14,Dedi,Kelistrikan,LMP-001,1,70000,0,Tunai,Completed,0
+SRV-0057,2026-07-13,Raka,Servis Ringan,OLI-002,2,88000,45000,QRIS,Completed,41
+SRV-0425,2026-09-03,Budi,Ganti Oli,FLT-001,1,52000,20000,QRIS,Completed,28
+SRV-0216,2026-08-03,Dedi,Servis Ringan,OLI-002,1,88000.0,0,QRIS,Completed,0
+SRV-0129,2026-09-26,Andi,Servis Ringan,BAT-001,1,245000,45000,Tunai,Cancelled,58
+SRV-0068,2026-07-03,Andi,Ganti Oli,BRK-002,0,42000,20000,Tunai,Completed,33
+SRV-0399,2026-11-09,Raka,Pengereman & Kaki-Kaki,FLT-001,1,52000,35000,TRANSFER,Completed,47
+SRV-0354,2026-08-20,Raka,Servis Ringan,BRK-001,1,48000,0,QRIS,Completed,0
+SRV-0211,2026-11-24,Budi,Ganti Oli,BRK-002,2,42000,0,QRIS,Completed,0
+SRV-0146,21 Jul 2026,Andi,Kelistrikan,SPK-001,2,25000,40000,Transfer,Completed,34
+SRV-0391,2026-07-24,Raka,Kelistrikan,BRK-001,1,48000,40000,Tunai,Completed,42
+SRV-0320,2026-10-31,Budi,Ganti Oli,SPK-001,1,25000,20000,Tunai,Completed,22
+SRV-0196,2026-11-24,Budi,Ganti Oli,BRK-002,1,42000,20000,Tunai,Completed,24
+SRV-0280,2026-11-03,Andi,Servis Ringan,CVT-002,1,75000,45000,QRIS,Completed,43
+SRV-0148,2026-11-12,BUDI,Servis Besar,BRK-001,1,48000,0,QRIS,Selesai ,0
+SRV-0272,2026-11-04,Dedi,Servis Besar,SPK-001,1,25000,95000,QRIS,Completed,98
+SRV-0349,2026-07-10,Andi,Ganti Oli,BRK-001,2,48000,20000,QRIS,Completed,15
+SRV-0031,2026-12-18,Raka,Kelistrikan,OLI-001,1,55000,40000,Transfer,Completed,28
+SRV-0142,2026-11-07,Dedi,Servis Ringan,LMP-001,1,70000,45000,Transfer,Completed,52
+SRV-0246,2026-08-05,Budi,Servis Ringan,BRK-001,1,48000,45000,Tunai,Completed,46
+SRV-0304,15/08/2026,Andi,Pengereman & Kaki-Kaki,OLI-002,1,88000,35000,Transfer,Completed,31
+SRV-0271,2026-09-12,Andi,Ganti Oli,TIR-001,1,230000,0,QRIS,Completed,0
+SRV-0042,2026-12-19,Andi,Servis Ringan,FLT-001,1,52000,45000,Transfer,Cancelled,37
+SRV-0299,2026-09-05,andi,Servis Ringan,CVT-002,1,75000,45000,QRIS,selesai,58
+SRV-0439,2026-08-11,Dedi,Ganti Oli,SPK-001,1,25000,20000,Tunai,Completed,15
+SRV-0282,2026-12-10,Raka,Pengereman & Kaki-Kaki,OLI-002,1,"88,000",35000,QRIS,Completed,55
+SRV-0392,27 Aug 2026,Dedi,Servis Ringan,CVT-001,1,130000,45000,QRIS,Completed,59
+SRV-0064,2026-11-03,Budi,Servis Ringan,BRK-002,1,42000,45000,QRIS,Completed,46
+SRV-0301,2026-10-03,Andi,Ganti Oli,CVT-001,2,130000,20000,Transfer,Completed,15
+SRV-0252,21/11/2026,Andi,Servis Ringan,OLI-001,1,55000,0,QRIS,Completed,0
+SRV-0266,2026-10-24,dedi,Servis Ringan,CVT-002,1,75000,45000,Tunai,Selesai ,57
+SRV-0305,2026-09-22,Budi,Servis Ringan,CVT-001,1,130000,45000,Tunai,Completed,35
+SRV-0099,2026-08-16,Andi,Ganti Oli,LMP-001,1,70000,20000,Transfer,Completed,29
+SRV-0137,2026-09-25,Andi,Servis Ringan,OLI-002,1,88000,45000,Tunai,Completed,40
+SRV-0302,2026-07-12,Dedi,Servis Ringan,SPK-001,2,25000,45000,Tunai,Cancelled,64
+SRV-0371,2026-09-27,Raka,Ganti Oli,LMP-001,1,70000,0,QRIS,Completed,0
+SRV-0273,2026-08-27,Raka,Ganti Oli,SPK-001,1,Rp 25.000,20000,QRIS,Completed,24
+SRV-0227,13 Oct 2026,Andi,Ganti Oli,BRK-001,1,48000,20000,QRIS,Completed,15
+SRV-0428,2026-10-31,DEDI,Servis Ringan,TIR-001,1,230000,0,Tunai,DONE,0
+SRV-0070,2026-11-18,Raka,Servis Ringan,OLI-001,1,55000,0,Tunai,Completed,0
+SRV-0008,2026-07-15,Andi,Pengereman & Kaki-Kaki,BAT-001,1,"245,000",0,Tunai,Completed,0
+SRV-0435,2026-12-14,Raka,Ganti Oli,OLI-002,1,88000,20000,QRIS,Completed,40
+SRV-0125,2026-10-17,Budi,Kelistrikan,OLI-001,1,55000,40000,Tunai,Completed,44
+SRV-0374,2026-10-05,raka,Pengereman & Kaki-Kaki,FLT-001,1,52000,35000,Tunai,PROSES,49
+SRV-0376,2026-09-08,Andi,Servis Ringan,OLI-001,1,55000,45000,Tunai,Completed,63
+SRV-0411,2026-08-26,Andi,Servis Besar,SPK-001,2,25000,95000,Tunai,Completed,95
+SRV-0210,2026-09-22, Budi ,Servis Ringan,CVT-001,1,130000,0,Tunai,completed,0
+SRV-0268,2026-11-30,Dedi,Servis Ringan,OLI-001,1,55000,45000,Tunai,Completed,53
+SRV-0225,2026-09-21,Andi,Servis Ringan,,1,88000,45000,Transfer,Completed,39
+SRV-0297,2026-07-17,Raka,Servis Besar,OLI-001,1,55000,0,Transfer,Completed,0
+SRV-0071,2026-08-17,Andi,Ganti Oli,SPK-001,2,25000,20000,Tunai,Completed,25
+SRV-0041,25/11/2026,Andi,Ganti Oli,FLT-001,2,52000,20000,Tunai,Completed,32
+SRV-0192,2026-08-05,Raka,Kelistrikan,OLI-002,1,88000,40000,Tunai,Pending,35
+SRV-0278,2026-09-13,raka,Kelistrikan,BRG-001,2,40000,40000,Transfer,completed,41
+SRV-0033,2026-10-17,Raka,Ganti Oli,CVT-001,1,"130,000",20000,QRIS,Completed,20
+SRV-0424,2026-11-23,Budi,Pengereman & Kaki-Kaki,OLI-001,1,55000,35000,Transfer,Completed,59
+SRV-0251,2026-07-27,budi,Ganti Oli,OLI-002,1,88000,0,Tunai,Selesai ,0
+SRV-0394,2026-08-05,Dedi,Ganti Oli,OLI-002,1,88000,20000,Tunai,Completed,29
+SRV-0054,2026-07-06,Dedi,Servis Ringan,LMP-001,1,70000,45000,Tunai,Completed,65
+SRV-0333,2026-12-19,Raka,Servis Ringan,CVT-002,1,75000,45000,Tunai,Completed,43
+SRV-0265,2026-11-21,Dedi,Kelistrikan,BRK-001,2,48000,0,QRIS,Completed,0
+SRV-0017,2026-11-10,Dedi,Ganti Oli,SPK-001,1,25000,20000,Tunai,Completed,17
+SRV-0352,2026-10-13,Dedi,Pengereman & Kaki-Kaki,OIL-XYZ,1,55000,35000,Tunai,Completed,57
+SRV-0114,1 Aug 2026,Dedi,Ganti Oli,OLI-002,1,88000,0,QRIS,Completed,0
+SRV-0162,2026-12-16,Budi,Pengereman & Kaki-Kaki,BRK-001,1,48000,35000,QRIS,Completed,53
+SRV-0066,2026-09-01,Budi,Ganti Oli,BRK-001,1,48000,20000,Tunai,Completed,24
+SRV-0393,16 Dec 2026,Andi,Ganti Oli,CVT-001,1,130000,0,QRIS,Pending,0
+SRV-0112,2026-08-09,Dedi,Servis Besar,OLI-001,1,55000,95000,QRIS,Completed,111
+SRV-0340,2026-07-30,Raka,Pengereman & Kaki-Kaki,OLI-002,1,88000,0,QRIS,Completed,0
+SRV-0385,2026-08-03,  dedi,Kelistrikan,OLI-001,1,55000,0,Transfer,completed,0
+SRV-0401,2026-12-11,Raka,Servis Besar,FLT-001,1,52000,95000,Tunai,Completed,109
+SRV-0111,2026-11-04,Budi,Ganti Oli,FLT-001,1,52000,0,QRIS,Completed,0
+SRV-0168,2026-10-23,Budi,Servis Besar,BRG-001,1,40000,95000,tunai,Pending,114
+SRV-0406,2026-08-21,  dedi,Pengereman & Kaki-Kaki,CVT-001,1,130000,0,QRIS,selesai,0
+SRV-0074,2026-07-17,Dedi,Servis Ringan,SPK-001,2,25000,45000,QRIS,Completed,53
+SRV-0016,2026-12-03, Dedi ,Kelistrikan,BRK-001,1,48000,40000,QRIS,Selesai ,54
+SRV-0244,2026-09-10,Budi,Ganti Oli,CVT-001,1,130000,20000,Tunai,Pending,37
+SRV-0378,2026-09-23,Andi,Ganti Oli,SPK-001,2,25000,20000,tunai,Completed,31
+SRV-0199,2026-09-06,Dedi,Ganti Oli,BRG-001,1,40000,20000,Tunai,Completed,17
+SRV-0150,2026-12-17,Raka,Pengereman & Kaki-Kaki,TIR-001,1,Rp 230.000,35000,Tunai,Completed,49
+SRV-0213,2026-11-18,Dedi,Pengereman & Kaki-Kaki,BAT-001,1,245000,0,QRIS,Completed,0
+SRV-0012,2026-09-14,Dedi,Ganti Oli,OLI-001,2,"55,000",0,Transfer,Completed,0
+SRV-0356,2026-08-11,Andi,Pengereman & Kaki-Kaki,SPK-001,2,25000,35000,Tunai,Completed,50
+SRV-0152,2026-08-29,Andi,Servis Ringan,SPK-001,1,25000,0,QRIS,Cancelled,0
+SRV-0207,2026-09-13,Budi,Ganti Oli,FLT-001,2,52000,0,QRIS,Cancelled,0
+SRV-0200,2026-08-23,Dedi,Servis Ringan,OLI-002,1,88000,45000,QRIS,Cancelled,46
+SRV-0097,2026-12-09,Raka,Kelistrikan,CVT-001,1,130000,40000,tunai,Pending,48
+SRV-0340,2026-07-30,Raka,Pengereman & Kaki-Kaki,SPK-001,2,25000,35000,QRIS,Completed,45
+SRV-0388,2026-07-03,Andi,Servis Ringan,SPK-001,2,25000,45000,Transfer,Completed,50
+SRV-0335,2026-08-27,Andi,Servis Ringan,LMP-001,1,70000,45000,QRIS,Completed,60
+SRV-0404,2026-12-20,andi,Pengereman & Kaki-Kaki,FLT-001,1,52000,35000,Tunai,selesai,47
+SRV-0175,11 Dec 2026,Andi,Pengereman & Kaki-Kaki,OLI-002,1,88000,35000,Tunai,Pending,46
+SRV-0440,2026-08-16,Dedi,Servis Ringan,TIR-001,2,230000,45000,QRIS,Completed,53
+SRV-0040,5 Sep 2026,Andi,Servis Ringan,CVT-002,2,75000,45000,Tunai,Completed,43
+SRV-0201,2026-11-17,Dedi,Kelistrikan,OLI-002,1,88000,40000,QRIS,Pending,37
+SRV-0012,2026-09-14,DEDI,Ganti Oli,SPK-001,2,25000,20000,Transfer,DONE,15
+SRV-0432,2026-12-17,Andi,Pengereman & Kaki-Kaki,OLI-001,1,55000,35000,Transfer,Completed,55
+SRV-0444,2026-12-05,Budi,Pengereman & Kaki-Kaki,OLI-001,1,55000,35000,QRIS,Completed,47
+SRV-0334,2026-10-16,Andi,Kelistrikan,CVT-002,1,75000,0,Transfer Bank,Completed,0
+SRV-0250,2026-09-17,Dedi,Servis Ringan,SPK-001,1,Rp 25.000,45000,Tunai,Completed,43
+SRV-0202,2026-07-21, Raka ,Kelistrikan,LMP-001,1,70000,0,Tunai,completed,0
+SRV-0207,2026-09-13,Budi,Ganti Oli,BRK-002,1,42000,20000,QRIS,Cancelled,28
+SRV-0229,2026-07-21,  dedi,Pengereman & Kaki-Kaki,BRK-001,1,48000,35000,QRIS,selesai,32
+SRV-0219,2026-10-06,Dedi,Pengereman & Kaki-Kaki,BAT-001,1,245000,35000,Tunai,Completed,59
+SRV-0373,2026-10-12,Budi,Ganti Oli,SPK-001,1,25000,20000,Transfer,Completed,33
+SRV-0237,2026-07-20,Budi,Pengereman & Kaki-Kaki,OLI-001,1,55000,35000,Tunai,Completed,43
+SRV-0152,2026-08-29,Andi,Servis Ringan,FLT-001,1,52000,45000,QRIS,Cancelled,60
+SRV-0447,2026-08-29,Budi,Ganti Oli,CVT-001,1,"130,000",20000,QRIS,Completed,38
+SRV-0277,2026-08-22,Andi,Pengereman & Kaki-Kaki,BRK-001,1,48000,35000,Tunai,Completed,48
+SRV-0147,2026-09-18,Dedi,Servis Besar,CVT-001,1,130000,95000,QRIS,Completed,95
+SRV-0315,2026-07-08,Dedi,Pengereman & Kaki-Kaki,CVT-002,1,75000,35000,QRIS,Completed,47
+SRV-0283,2026-09-11,Raka,Servis Ringan,FLT-001,1,52000,45000,QRIS,Completed,39
+SRV-0235,2026-09-25,Raka,Pengereman & Kaki-Kaki,OLI-001,1,55000.0,35000,Transfer,Completed,45
+SRV-0013,2026-09-15,Andi,Ganti Oli,LMP-001,1,70000,20000,Tunai,Pending,34
+SRV-0297,2026-07-17,Raka,Servis Besar,LMP-001,1,70000,95000,Transfer,Completed,108
+SRV-0419,2026-09-30,Budi,Ganti Oli,BRK-002,1,42000,20000,Tunai,Completed,31
+SRV-0163,2026-10-31,Andi,Pengereman & Kaki-Kaki,OLI-002,2,88000,35000, QRIS,Cancelled,32
+SRV-0098,2026-08-12,Raka,Kelistrikan,BRK-002,0,42000,40000,Tunai,Completed,26
+SRV-0339,2026-10-18,Budi,Ganti Oli,OLI-002,2,"88,000",20000,QRIS,Completed,31
+SRV-0176,2026-10-01,Raka,Servis Ringan,BRK-001,1,48000,45000,Tunai,Cancelled,52
+SRV-0365,2026-09-05,Raka,Servis Ringan,LMP-001,1,70000,45000,QRIS,Completed,38
+SRV-0126,2026-07-28,Raka,Pengereman & Kaki-Kaki,BRK-002,1,42000,35000,Tunai,Completed,41
+SRV-0265,2026-11-21,Dedi,Kelistrikan,FLT-001,1,52000,40000,QRIS,Completed,32
+SRV-0187,2026-10-09,Dedi,Kelistrikan,TIR-001,1,230000.0,0,QRIS,Completed,0
+SRV-0238,2026-12-11,Dedi,Servis Besar,SPK-001,0,25000,95000,Tunai,Completed,85
+SRV-0332,2026-08-26,Budi,Kelistrikan,BRK-001,2,48000,40000,Tunai,Completed,29
+SRV-0167,2026-12-02,Andi,Servis Ringan,CVT-001,1,130000,0,Tunai ,Completed,0
+SRV-0390,2026-09-19,Budi,Kelistrikan,SPK-001,1,25000,40000,QRIS,Completed,48
+SRV-0353,2026-10-12,Andi,Pengereman & Kaki-Kaki,OLI-002,2,88000,0,Transfer,Completed,0
+SRV-0246,2026-08-05,Budi,Servis Ringan,BRK-001,1,48000,45000,Tunai,Completed,46
+SRV-0127,2026-12-20,Budi,Servis Ringan,BRK-001,1,48000,0,QRIS,Completed,0
+SRV-0079,2026-10-17,Budi,Servis Ringan,OIL-XYZ,1,75000,0,Tunai,Completed,0
+SRV-0290,2026-08-08,Dedi,Servis Ringan,SPK-001,2,"25,000",0,Transfer,Completed,0
+SRV-0079,2026-10-17,Budi,Servis Ringan,OLI-001,1,55000,45000,Tunai,Completed,55
+SRV-0259,2026-10-16, Budi ,Pengereman & Kaki-Kaki,LMP-001,1,70000,35000,QRIS,selesai,41
+SRV-0285,2026-08-03,Raka,Ganti Oli,FLT-001,1,Rp 52.000,0,Transfer,Completed,0
+SRV-0087,2026-08-03,Raka,Servis Ringan,CVT-002,1,75000,45000,QRIS,Completed,57
+SRV-0422,2026-11-19,Andi,Ganti Oli,OLI-001,1,55000,20000,QRIS,Completed,15
+SRV-0361,31 Aug 2026,Budi,Pengereman & Kaki-Kaki,SPK-001,2,25000,0,QRIS,Completed,0
+SRV-0416,2026-11-15,Dedi,Servis Besar,CVT-001,1,130000,95000,Tunai,Completed,115
+SRV-0353,2026-10-12,Andi,Pengereman & Kaki-Kaki,TIR-001,1,230000,35000,tf,Completed,46
+SRV-0005,2026-07-21,Raka,Pengereman & Kaki-Kaki,FLT-001,2,52000,0,Transfer,Completed,0
+SRV-0188,2026-07-03,Budi,Servis Ringan,OLI-001,1,55000,45000,Tunai,Completed,63
+SRV-0430,2026-11-26,Dedi,Pengereman & Kaki-Kaki,BRG-001,1,40000,35000,Transfer,Completed,36
+SRV-0312,2026-11-27,Budi,Ganti Oli,BRK-001,-2,48000,20000,Tunai,Completed,15
+SRV-0023,2026-07-24,Andi,Ganti Oli,OLI-001,1,55000,20000,QRIS,Completed,25
+SRV-0173,2026-11-03,Andi,Ganti Oli,BRG-001,1,40000,20000,Tunai,Completed,37
+SRV-0149,2026-08-05,ANDI,Ganti Oli,CVT-001,1,130000,20000,QRIS,completed,37
+SRV-0126,2026-07-28,Raka,Pengereman & Kaki-Kaki,SPK-001,1,25000,0,Tunai,Completed,0
+SRV-0431,2026-08-08,Raka,Servis Ringan,SPK-001,1,25000,0,QRIS,Completed,0
+SRV-0361,2026-08-31,Budi,Pengereman & Kaki-Kaki,OLI-001,1,Rp 55.000,35000,QRIS,Completed,55
+SRV-0373,2026-10-12,Budi,Ganti Oli,OLI-001,1,55000,0,Transfer,Completed,0
+SRV-0437,2026-09-27,Dedi,Pengereman & Kaki-Kaki,FLT-001,1,52000,0,QRIS,Completed,0
+SRV-0408,10 Sep 2026,Raka,Ganti Oli,LMP-001,1,70000,20000,QRIS,Completed,28
+SRV-0287,2026-08-03,Andi,Servis Ringan,BRG-001,1,40000,45000,Tunai,Completed,49
+SRV-0357,2026-07-03,Dedi,Kelistrikan,LMP-001,1,70000,0,Tunai,Completed,0
+SRV-0381,2026-07-25, Budi ,Ganti Oli,SPK-001,1,25000,0,QRIS,DONE,0
+SRV-0105,2026-07-09,Raka,Servis Besar,OLI-002,1,88000,95000,Transfer,Completed,87
+SRV-0362,2026-10-12,Dedi,Servis Besar,OLI-002,0,88000,0,QRIS,Completed,0
+SRV-0062,2026-08-20,Budi,Servis Ringan,TIR-001,1,230000,45000,QRIS,Completed,61
+SRV-0276,2026-08-30,Andi,Pengereman & Kaki-Kaki,BRK-002,1,42000,35000,QRIS,Completed,48
+SRV-0021,2026-10-12, Raka ,Pengereman & Kaki-Kaki,BRK-002,1,42000,35000,Tunai,completed,33
+SRV-0395,2026-08-18,Raka,Ganti Oli,OLI-001,-1,55000,20000,Tunai,Completed,23
+SRV-0178,2026-11-19,Andi,Pengereman & Kaki-Kaki,OLI-001,1,55000,35000,Tunai,Cancelled,34
+SRV-0328,2026-11-12,Raka,Kelistrikan,BRK-001,1,48000,40000,QRIS,Completed,36
+SRV-0206,2026-07-10,Andi,Servis Ringan,BRK-001,1,48000,45000,Tunai,Cancelled,61
+SRV-0016,2026-12-03,  dedi,Kelistrikan,BRG-001,1,40000,0,QRIS,DONE,0
+SRV-0144,21 Oct 2026,Dedi,Servis Ringan,BRK-002,1,42000,45000,Tunai,Completed,54
+SRV-0423,2026-09-27,Andi,Servis Ringan,SPK-001,1,25000,45000,Transfer,Completed,55
+SRV-0083,2026-11-27,Dedi,Servis Besar,BRK-001,1,48000,95000,Transfer,Completed,100
+SRV-0145,2026-12-13,raka,Ganti Oli,BRG-001,1,40000,0,QRIS,DONE,0
+SRV-0434,2026-08-29,Budi,Servis Besar,BRK-002,1,42000,95000,Transfer,Completed,101
+SRV-0211,2026-11-24,Budi,Ganti Oli,BRK-001,1,48000,20000,QRIS,Completed,21
+SRV-0338,2026-09-06,Raka,Ganti Oli,OLI-001,1,55000,20000,Tunai,Completed,15
+SRV-0234,2026-11-19,Dedi,Ganti Oli,SPK-001,1,25000,20000,Tunai,Completed,16
+SRV-0314,2026-08-07,Budi,Servis Besar,OLI-002,2,88000,95000,Tunai,Completed,115
+SRV-0316,2026-07-04,Budi,Pengereman & Kaki-Kaki,FLT-001,1,52000,35000,Tunai,Completed,37
+SRV-0248,2026-10-05,Dedi,Ganti Oli,CVT-002,1,75000,20000,QRIS,Completed,28
+SRV-0437,2026-09-27,DEDI,Pengereman & Kaki-Kaki,OLI-001,1,55000,35000,QRIS,DONE,58
+SRV-0114,2026-08-01,Dedi,Ganti Oli,CVT-002,1,75000,20000,QRIS,Completed,16
+SRV-0412,2026-12-14,Budi,Ganti Oli,SPK-001,2,25000,20000,Tunai,Cancelled,21
+SRV-0143,2026-11-06,Andi,Kelistrikan,SPK-001,1,25000,0,Tunai,Cancelled,0
+SRV-0093,2026-10-06,Dedi,Kelistrikan,OLI-001,1,55000,40000,QRIS,Pending,50
+SRV-0406,2026-08-21,Dedi,Pengereman & Kaki-Kaki,SPK-001,1,25000,35000,QRIS,Completed,59
+SRV-0051,2026-12-11,Raka,Pengereman & Kaki-Kaki,CVT-001,1,130000,35000,QRIS,Completed,46
+SRV-0247,2026-11-30,dedi,Kelistrikan,SPK-001,1,25000,40000,Tunai,selesai,35
+SRV-0122,2026-10-19,Dedi,Kelistrikan,OLI-001,1,55000,40000,Tunai,Completed,38
+SRV-0113,2026-10-22,Dedi,Kelistrikan,FLT-001,1,52000,0,Tunai,Pending,0
+SRV-0329,10/08/2026,Dedi,Pengereman & Kaki-Kaki,SPK-001,2,25000,35000,QRIS,Completed,60
+SRV-0106,2026-10-02,Raka,Pengereman & Kaki-Kaki,OLI-002,2,88000,35000,Transfer,Cancelled,38
+SRV-0399,2026-11-09,Raka,Pengereman & Kaki-Kaki,FLT-001,1,52000,35000,TRANSFER,Completed,47
+SRV-0238,2026-12-11,Dedi,Servis Besar,OLI-002,1,88000,0,Tunai,Completed,0
+SRV-0421,2026-12-10,Andi,Ganti Oli,BRK-001,2,48000,20000,Transfer,Completed,38
+SRV-0156,2026-10-04,Andi,Ganti Oli,OLI-001,1,55000,20000,Tunai,Completed,39
+SRV-0414,2026-10-04,Dedi,Servis Ringan,LMP-001,1,70000,45000,Transfer,Completed,44
+SRV-0109,2026-11-27,Dedi,Pengereman & Kaki-Kaki,SPK-001,2,25000,35000,Tunai,Completed,60
+SRV-0158,2026-11-13,Dedi,Ganti Oli,SPK-001,1,25000,0,Tunai,Completed,0
+SRV-0103,2026-07-13,Dedi,Pengereman & Kaki-Kaki,BRK-001,1,48000,35000,Tunai,Completed,58
+SRV-0415,2026-11-15,Budi,Servis Besar,BRK-002,1,42000.0,95000,QRIS,Completed,91
+SRV-0342,2026-07-25,Budi,Servis Besar,SPK-001,1,25000,95000,QRIS,Pending,110
+SRV-0255,2026-12-14,Andi,Servis Ringan,OLI-002,1,88000,0,Transfer,Completed,0
+SRV-0241,2026-09-15,Budi,Servis Besar,PART-OLD,1,48000,95000,QRIS,Completed,112
+SRV-0326,2026-11-04,Raka,Ganti Oli,OLI-001,1,55000,0,Tunai,Completed,0
+SRV-0118,2026-10-24,Andi,Kelistrikan,BRK-001,1,48000.0,40000,QRIS,Cancelled,26
+SRV-0184,2026-10-11,Andi,Pengereman & Kaki-Kaki,OLI-002,1,88000,35000,QRIS,Completed,46
+SRV-0319,2026-08-14,Raka,Ganti Oli,SPK-001,1,25000,20000,Tunai,Completed,15
+SRV-0174,20/09/2026,Raka,Servis Besar,CVT-001,2,130000,95000,QRIS,Cancelled,102
+SRV-0397,2026-11-08,Andi,Servis Besar,SPK-001,2,25000,95000,QRIS,Completed,90
+SRV-0293,2026-07-29,Andi,Servis Ringan,BRK-001,1,48000,45000,Tunai,Cancelled,54
+SRV-0069,2026-09-14,Andi,Servis Ringan,SPK-001,1,25000,45000,Tunai,Completed,42
+SRV-0108,2026-11-20,Raka,Ganti Oli,FLT-001,1,52000,20000,Tunai,Completed,22
+SRV-0447,2026-08-29,Budi,Ganti Oli,OLI-001,1,55000,0,QRIS,Completed,0
+SRV-0263,2026-08-06,Raka,Servis Ringan,CVT-001,1,130000,0,QRIS,Completed,0
+SRV-0117,2026-07-14,ANDI,Pengereman & Kaki-Kaki,BRK-001,1,48000,35000,Tunai,completed,46
+SRV-0172,2026-11-10,Dedi,Kelistrikan,BRG-001,1,40000,40000,Tunai,Completed,28
+SRV-0214,2026-10-01,Budi,Kelistrikan,SPK-001,1,25000,40000,Tunai,Completed,28
+SRV-0425,2026-09-03,Budi,Ganti Oli,OLI-001,2,55000,0,Qris,Completed,0
+SRV-0020,2026-07-25,Dedi,Servis Ringan,BRG-001,1,40000,45000,QRIS,Completed,48
+SRV-0296,8 Nov 2026,Andi,Kelistrikan,TIR-001,1,230000,40000,QRIS,Completed,29
+SRV-0198,2026-08-14,Dedi,Kelistrikan,FLT-001,1,52000,40000,QRIS,Completed,35
+SRV-0046,2026-09-11,Raka,Ganti Oli,OLI-002,1,88000,20000,QRIS,Completed,40
+SRV-0212,2026-09-18,Budi,Servis Besar,OLI-001,1,55000,95000,Tunai,Completed,115
+SRV-0381,2026-07-25,Budi,Ganti Oli,BRK-002,2,42000,20000,QRIS,Completed,15
+SRV-0180,2026-11-26,Andi,Ganti Oli,SPK-001,1,25000,20000,QRIS,Completed,29
+SRV-0233,2026-10-29,Raka,Kelistrikan,CVT-001,1,130000,40000,Tunai,Completed,36
+SRV-0272,2026-11-04,Dedi,Servis Besar,CVT-002,1,75000,0,QRIS,Completed,0
+SRV-0271,2026-09-12,Andi,Ganti Oli,OIL-XYZ,2,55000,20000,QRIS,Completed,36
+SRV-0267,2026-11-15,Andi,Servis Ringan,SPK-001,1,25000,45000,QRIS,Completed,41
+SRV-0011,2026-10-28,raka,Kelistrikan,CVT-001,1,130000,0,Transfer,completed,0
+SRV-0121,2026-11-30,Raka,Servis Ringan,BAT-001,2,245000,0,Tunai,Completed,0
+SRV-0300,18 Oct 2026,Raka,Servis Ringan,BRK-001,1,48000,0,QRIS,Completed,0
+SRV-0372,2026-11-12,Raka,Servis Ringan,BRK-001,1,48000,45000,Transfer,Completed,56
+SRV-0258,2026-08-05,Raka,Ganti Oli,BRK-002,1,42000,20000,Tunai,Completed,31
+SRV-0236,2026-08-13,Andi,Servis Besar,LMP-001,1,Rp 70.000,95000,Tunai,Cancelled,100
+SRV-0403,2026-08-11,RAKA,Servis Besar,OLI-001,1,55000,0,QRIS,selesai,0
+SRV-0190,2026-12-04,BUDI,Ganti Oli,LMP-001,1,70000,20000,Tunai,DONE,15
+SRV-0029,2026-07-19,Budi,Servis Ringan,OLI-002,2,88000,45000,Transfer,Completed,53
+SRV-0014,2026-11-03,Budi,Ganti Oli,OLI-001,2,55000,20000,tf,Completed,21
+SRV-0429,2026-11-15,Andi,Ganti Oli,TIR-001,1,230000,20000,qris,Completed,38
+SRV-0350,2026-08-30,budi,Pengereman & Kaki-Kaki,CVT-002,1,75000,35000,Tunai,Selesai ,59
+SRV-0380,2026-07-13,Budi,Pengereman & Kaki-Kaki,BRK-001,1,"48,000",35000,Tunai,Completed,57
+SRV-0153,2026-10-06,Dedi,Kelistrikan,OLI-001,1,55000,40000,Tunai,Completed,51
+SRV-0144,2026-10-21,Dedi,Servis Ringan,BRK-001,1,48000,0,Tunai,Completed,0
+SRV-0070,2026-11-18,Raka,Servis Ringan,OLI-002,1,88000,45000,Tunai,Completed,49
+SRV-0405,2026-07-13,Dedi,Servis Ringan,OLI-001,1,55000,45000,QRIS,Completed,65
+SRV-0190,04/12/2026,Budi,Ganti Oli,CVT-001,1,130000,0,Tunai,Completed,0
+SRV-0368,2026-08-15,Raka,Servis Besar,,1,25000,95000,QRIS,Completed,85
+SRV-0245,2026-10-10,Budi,Ganti Oli,BAT-001,1,245000,20000,Tunai,Completed,28
+SRV-0077,2026-08-31,Andi,Servis Ringan,OLI-002,1,88000,45000,Tunai,Completed,40
+SRV-0386,2026-11-25,Andi,Kelistrikan,SPK-001,1,25000,40000,Transfer,Completed,46
+SRV-0292,2026-07-07,Raka,Ganti Oli,OLI-001,2,55000,20000,QRIS,Completed,29
+SRV-0177,13 Oct 2026,Budi,Ganti Oli,BRK-001,2,48000,20000,QRIS,Completed,20
